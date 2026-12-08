@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img src="assets/hero-light.svg" width="100%" alt="wert — release notes for a person. Games, tools and experiments by @wert-coder.">
+    <img src="assets/hero-light.svg" width="100%" alt="wert — I start too many projects. Games, tools and experiments by @wert-coder.">
   </picture>
 </p>
 
