@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img src="assets/hero-light.svg" width="100%" alt="wert — release notes for a person. Things made after hours. Version 2026.12.">
+    <img src="assets/hero-light.svg" width="100%" alt="wert — games, tools, and a Touch Bar cat. Built after work, mostly.">
   </picture>
 </p>
 
@@ -39,9 +39,9 @@ The full catalog, screenshots included, is at **[index.wert-coder.workers.dev](h
 - Teach the cat one more trick.
 - Take the week off.
 
-## Colophon
+## About this page
 
-No badge wall, no stats card, no tracking pixels. The header is an SVG in [`assets/`](assets), set in Georgia and your system's mono. The rest is markdown, because a README should load faster than the projects it describes.
+No badge wall, no stats card, no tracking pixels. The header is an SVG in [`assets/`](assets), set in Georgia and your system's mono, with the actual TouchPet cat. The rest is markdown, because a README should load faster than the projects it describes.
 
 That's the release. The next one ships when it's ready.
 
