@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-I'm wert. Solo developer. I build games and small tools on the side, then try to actually finish them.
+I'm wert, a solo developer who builds games and small tools on the side, then tries to actually finish them.
 
 Most of what's here runs on your machine and nowhere else: no accounts, no uploads, no analytics. The games are for playing; the tools are for keeping your files yours.
 
