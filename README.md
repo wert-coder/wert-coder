@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img src="assets/hero-light.svg" width="100%" alt="wert — games, tools, and experiments. Built after work, mostly.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/cover-light.svg">
+    <img src="assets/cover-light.svg" width="100%" alt="wert — games, tools, and experiments. Built after work, mostly.">
   </picture>
 </p>
 
