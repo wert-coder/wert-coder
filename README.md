@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/cover-light.svg">
-    <img src="assets/cover-light.svg" width="100%" alt="wert — games, tools, and experiments. Built after work, mostly.">
+    <img src="assets/cover-light.svg" width="100%" alt="wert — just build it. Games, tools, and experiments.">
   </picture>
 </p>
 
