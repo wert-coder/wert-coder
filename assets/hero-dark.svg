@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="380" viewBox="0 0 1280 380" role="img" aria-labelledby="title desc">
+  <title id="title">wert — things made after hours</title>
+  <desc id="desc">Release notes for a person: games, browser tools and experiments, version 2026.12.</desc>
+  <defs>
+    <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="1030" cy="190" r="330">
+      <stop offset="0" stop-color="#F6B45F" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#F6B45F" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.9" fill="#1A1A16"/>
+    </pattern>
+    <path id="arc" d="M 958,190 A 72,72 0 0 1 1102,190"/>
+    <style>
+      .mono { font-family: 'SF Mono', 'Cascadia Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+      .serif { font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif; }
+      .pulse { animation: pulse 2.8s ease-in-out infinite; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.28; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1280" height="380" fill="#0A0A0A"/>
+  <rect width="1280" height="380" fill="url(#dots)"/>
+  <rect width="1280" height="380" fill="url(#glow)"/>
+  <rect x="24.5" y="24.5" width="1231" height="331" fill="none" stroke="#26251F"/>
+
+  <!-- eyebrow -->
+  <rect x="72" y="74" width="7" height="7" fill="#F6B45F"/>
+  <g class="mono" font-size="12" letter-spacing="3.2" fill="#918B7E">
+    <text x="91" y="84">WERT-CODER</text>
+    <text x="216" y="84" fill="#F6B45F">/ RELEASE NOTES</text>
+  </g>
+
+  <!-- title -->
+  <g class="serif" fill="#F4F1EA">
+    <text x="70" y="212" font-size="84" letter-spacing="-1.6">Things made</text>
+    <text x="70" y="294" font-size="84" letter-spacing="-1.6" font-style="italic">after hours<tspan fill="#F6B45F" font-style="normal">.</tspan></text>
+  </g>
+
+  <!-- seal -->
+  <g>
+    <circle cx="1030" cy="190" r="92" fill="none" stroke="#F6B45F" stroke-opacity="0.85" stroke-width="1.5"/>
+    <circle cx="1030" cy="190" r="83" fill="none" stroke="#F6B45F" stroke-opacity="0.22" stroke-width="1"/>
+    <text class="mono" font-size="11" letter-spacing="4.6" fill="#F4F1EA" fill-opacity="0.78">
+      <textPath href="#arc" xlink:href="#arc" startOffset="50%" text-anchor="middle">AFTER HOURS</textPath>
+    </text>
+    <g shape-rendering="crispEdges"><rect x="1010" y="146" width="4" height="4" fill="#F6B45F"/><rect x="1046" y="146" width="4" height="4" fill="#F6B45F"/><rect x="1010" y="150" width="4" height="4" fill="#F6B45F"/><rect x="1014" y="150" width="4" height="4" fill="#F6B45F"/><rect x="1042" y="150" width="4" height="4" fill="#F6B45F"/><rect x="1046" y="150" width="4" height="4" fill="#F6B45F"/><rect x="1010" y="154" width="4" height="4" fill="#F6B45F"/><rect x="1014" y="154" width="4" height="4" fill="#F6B45F"/><rect x="1018" y="154" width="4" height="4" fill="#F6B45F"/><rect x="1038" y="154" width="4" height="4" fill="#F6B45F"/><rect x="1042" y="154" width="4" height="4" fill="#F6B45F"/><rect x="1046" y="154" width="4" height="4" fill="#F6B45F"/><rect x="1010" y="158" width="4" height="4" fill="#F6B45F"/><rect x="1014" y="158" width="4" height="4" fill="#F6B45F"/><rect x="1018" y="158" width="4" height="4" fill="#F6B45F"/><rect x="1022" y="158" width="4" height="4" fill="#F6B45F"/><rect x="1026" y="158" width="4" height="4" fill="#F6B45F"/><rect x="1030" y="158" width="4" height="4" fill="#F6B45F"/><rect x="1034" y="158" width="4" height="4" fill="#F6B45F"/><rect x="1038" y="158" width="4" height="4" fill="#F6B45F"/><rect x="1042" y="158" width="4" height="4" fill="#F6B45F"/><rect x="1046" y="158" width="4" height="4" fill="#F6B45F"/><rect x="1010" y="162" width="4" height="4" fill="#F6B45F"/><rect x="1014" y="162" width="4" height="4" fill="#F6B45F"/><rect x="1018" y="162" width="4" height="4" fill="#F6B45F"/><rect x="1022" y="162" width="4" height="4" fill="#F6B45F"/><rect x="1026" y="162" width="4" height="4" fill="#F6B45F"/><rect x="1030" y="162" width="4" height="4" fill="#F6B45F"/><rect x="1034" y="162" width="4" height="4" fill="#F6B45F"/><rect x="1038" y="162" width="4" height="4" fill="#F6B45F"/><rect x="1042" y="162" width="4" height="4" fill="#F6B45F"/><rect x="1046" y="162" width="4" height="4" fill="#F6B45F"/><rect x="1010" y="166" width="4" height="4" fill="#F6B45F"/><rect x="1022" y="166" width="4" height="4" fill="#F6B45F"/><rect x="1026" y="166" width="4" height="4" fill="#F6B45F"/><rect x="1030" y="166" width="4" height="4" fill="#F6B45F"/><rect x="1034" y="166" width="4" height="4" fill="#F6B45F"/><rect x="1046" y="166" width="4" height="4" fill="#F6B45F"/><rect x="1010" y="170" width="4" height="4" fill="#F6B45F"/><rect x="1014" y="170" width="4" height="4" fill="#F6B45F"/><rect x="1018" y="170" width="4" height="4" fill="#F6B45F"/><rect x="1022" y="170" width="4" height="4" fill="#F6B45F"/><rect x="1026" y="170" width="4" height="4" fill="#F6B45F"/><rect x="1030" y="170" width="4" height="4" fill="#F6B45F"/><rect x="1034" y="170" width="4" height="4" fill="#F6B45F"/><rect x="1038" y="170" width="4" height="4" fill="#F6B45F"/><rect x="1042" y="170" width="4" height="4" fill="#F6B45F"/><rect x="1046" y="170" width="4" height="4" fill="#F6B45F"/><rect x="1010" y="174" width="4" height="4" fill="#F6B45F"/><rect x="1014" y="174" width="4" height="4" fill="#F6B45F"/><rect x="1018" y="174" width="4" height="4" fill="#F6B45F"/><rect x="1022" y="174" width="4" height="4" fill="#F6B45F"/><rect x="1034" y="174" width="4" height="4" fill="#F6B45F"/><rect x="1038" y="174" width="4" height="4" fill="#F6B45F"/><rect x="1042" y="174" width="4" height="4" fill="#F6B45F"/><rect x="1046" y="174" width="4" height="4" fill="#F6B45F"/><rect x="1010" y="178" width="4" height="4" fill="#F6B45F"/><rect x="1014" y="178" width="4" height="4" fill="#F6B45F"/><rect x="1018" y="178" width="4" height="4" fill="#F6B45F"/><rect x="1022" y="178" width="4" height="4" fill="#F6B45F"/><rect x="1026" y="178" width="4" height="4" fill="#F6B45F"/><rect x="1030" y="178" width="4" height="4" fill="#F6B45F"/><rect x="1034" y="178" width="4" height="4" fill="#F6B45F"/><rect x="1038" y="178" width="4" height="4" fill="#F6B45F"/><rect x="1042" y="178" width="4" height="4" fill="#F6B45F"/><rect x="1046" y="178" width="4" height="4" fill="#F6B45F"/><rect x="1014" y="182" width="4" height="4" fill="#F6B45F"/><rect x="1018" y="182" width="4" height="4" fill="#F6B45F"/><rect x="1022" y="182" width="4" height="4" fill="#F6B45F"/><rect x="1026" y="182" width="4" height="4" fill="#F6B45F"/><rect x="1030" y="182" width="4" height="4" fill="#F6B45F"/><rect x="1034" y="182" width="4" height="4" fill="#F6B45F"/><rect x="1038" y="182" width="4" height="4" fill="#F6B45F"/><rect x="1042" y="182" width="4" height="4" fill="#F6B45F"/><rect x="1018" y="186" width="4" height="4" fill="#F6B45F"/><rect x="1022" y="186" width="4" height="4" fill="#F6B45F"/><rect x="1026" y="186" width="4" height="4" fill="#F6B45F"/><rect x="1030" y="186" width="4" height="4" fill="#F6B45F"/><rect x="1034" y="186" width="4" height="4" fill="#F6B45F"/><rect x="1038" y="186" width="4" height="4" fill="#F6B45F"/><rect x="1022" y="190" width="4" height="4" fill="#F6B45F"/><rect x="1026" y="190" width="4" height="4" fill="#F6B45F"/><rect x="1030" y="190" width="4" height="4" fill="#F6B45F"/><rect x="1034" y="190" width="4" height="4" fill="#F6B45F"/></g>
+    <text x="1030" y="228" class="mono" font-size="12" letter-spacing="5" fill="#F6B45F" text-anchor="middle">WERT</text>
+    <text x="1030" y="248" class="mono" font-size="8.5" letter-spacing="2.6" fill="#918B7E" text-anchor="middle">EST. 2026</text>
+  </g>
+
+  <!-- footer -->
+  <line x1="72" y1="320" x2="1208" y2="320" stroke="#23221D"/>
+  <g class="mono" font-size="10.5" letter-spacing="2" fill="#918B7E">
+    <text x="72" y="345" fill="#F6B45F">v2026.12</text>
+    <text x="141" y="345" fill="#5C574D">·</text>
+    <text x="158" y="345">8 THINGS IN THE CATALOG</text>
+    <text x="360" y="345" fill="#5C574D">·</text>
+    <text x="377" y="345">OPEN SOURCE</text>
+    <text x="480" y="345" fill="#5C574D">·</text>
+    <text x="497" y="345">NO TRACKERS</text>
+  </g>
+  <g class="mono" font-size="10.5" letter-spacing="2">
+    <circle class="pulse" cx="1060" cy="341" r="3.5" fill="#F6B45F"/>
+    <text x="1208" y="345" fill="#918B7E" text-anchor="end">STATUS: SHIPPING</text>
+  </g>
+</svg>
