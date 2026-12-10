@@ -20,6 +20,7 @@ The full catalog, screenshots included, is at **[index.wert-coder.workers.dev](h
 | wip 0.4 | **[Sodium](https://github.com/wert-coder/sodium)** | Open-world crime sandbox in Nightfall City.<br><sub>Godot 4 · GDScript</sub> |
 | beta | **[Matinee](https://matinee.wert-coder.workers.dev)** | Film picks from MovieLens 25M, with reasons and somewhere to watch.<br><sub>React · Cloudflare</sub> |
 | v1 | **[Transmute](https://transmute-app.pages.dev)** | PDFs to images, plus documents, data, audio and video. Nothing uploaded.<br><sub>React · WASM</sub> |
+| v0.4 | **[Tokensight](https://github.com/wert-coder/tokensight)** | Token usage and cost reports for OpenCode, in the TUI or terminal.<br><sub>TypeScript · OpenCode</sub> |
 | wip 0.1 | **[bgcut](https://bgcut-app.pages.dev)** | Background removal in the browser. WebGPU, WASM, MIT licensed.<br><sub>TypeScript · WebGPU</sub> |
 | prototype | **[MemoryMirror](https://memorymirror-app.pages.dev)** | A quiet, private place for memories of the people you love.<br><sub>TypeScript · On-device</sub> |
 | released | **[TouchPet](https://github.com/wert-coder/TouchPet)** | A pixel cat on the MacBook Touch Bar. Four scenes, one tree.<br><sub>Swift 6 · AppKit</sub> |
